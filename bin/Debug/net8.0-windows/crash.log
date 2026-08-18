@@ -1,3 +1,0 @@
-Thread exception: System.NullReferenceException: Object reference not set to an instance of an object.
-   at TextAnalysisTool.NET.LineCollectionDisplayListBox.WndProc(Message& m) in C:\Users\Administrator\Desktop\tool\TextAnalysisTool\LineCollectionDisplayListBox.cs:line 945
-   at System.Windows.Forms.NativeWindow.Callback(HWND hWnd, MessageId msg, WPARAM wparam, LPARAM lparam)
