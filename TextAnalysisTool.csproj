@@ -1,0 +1,27 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>disable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <ApplicationIcon>Resources\TextAnalysisTool.ico</ApplicationIcon>
+    <StartupObject>TextAnalysisTool.NET.Program</StartupObject>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <SupportedOSPlatformVersion>7.0</SupportedOSPlatformVersion>
+    <NoWarn>CA1416</NoWarn>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <DefaultItemExcludes>$(DefaultItemExcludes);Benchmark\**</DefaultItemExcludes>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Resources\TextAnalysisTool.ico">
+      <LogicalName>TextAnalysisTool.NET.TextAnalysisTool.ico</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TextAnalysisTool.NET.txt">
+      <LogicalName>TextAnalysisTool.NET.TextAnalysisTool.NET.txt</LogicalName>
+    </EmbeddedResource>
+  </ItemGroup>
+
+</Project>
