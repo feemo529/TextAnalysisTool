@@ -1,0 +1,14 @@
+E:\迅雷下载\TextAnalysisTool.NET\TextAnalysisTool\Benchmark\bin\Release\net8.0\Benchmark.exe
+E:\迅雷下载\TextAnalysisTool.NET\TextAnalysisTool\Benchmark\bin\Release\net8.0\Benchmark.deps.json
+E:\迅雷下载\TextAnalysisTool.NET\TextAnalysisTool\Benchmark\bin\Release\net8.0\Benchmark.runtimeconfig.json
+E:\迅雷下载\TextAnalysisTool.NET\TextAnalysisTool\Benchmark\bin\Release\net8.0\Benchmark.dll
+E:\迅雷下载\TextAnalysisTool.NET\TextAnalysisTool\Benchmark\bin\Release\net8.0\Benchmark.pdb
+E:\迅雷下载\TextAnalysisTool.NET\TextAnalysisTool\Benchmark\obj\Release\net8.0\Benchmark.GeneratedMSBuildEditorConfig.editorconfig
+E:\迅雷下载\TextAnalysisTool.NET\TextAnalysisTool\Benchmark\obj\Release\net8.0\Benchmark.AssemblyInfoInputs.cache
+E:\迅雷下载\TextAnalysisTool.NET\TextAnalysisTool\Benchmark\obj\Release\net8.0\Benchmark.AssemblyInfo.cs
+E:\迅雷下载\TextAnalysisTool.NET\TextAnalysisTool\Benchmark\obj\Release\net8.0\Benchmark.csproj.CoreCompileInputs.cache
+E:\迅雷下载\TextAnalysisTool.NET\TextAnalysisTool\Benchmark\obj\Release\net8.0\Benchmark.dll
+E:\迅雷下载\TextAnalysisTool.NET\TextAnalysisTool\Benchmark\obj\Release\net8.0\refint\Benchmark.dll
+E:\迅雷下载\TextAnalysisTool.NET\TextAnalysisTool\Benchmark\obj\Release\net8.0\Benchmark.pdb
+E:\迅雷下载\TextAnalysisTool.NET\TextAnalysisTool\Benchmark\obj\Release\net8.0\Benchmark.genruntimeconfig.cache
+E:\迅雷下载\TextAnalysisTool.NET\TextAnalysisTool\Benchmark\obj\Release\net8.0\ref\Benchmark.dll

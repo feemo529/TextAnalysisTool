@@ -1,0 +1,853 @@
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 1ms
+    EndUpdate+Redraw: 1ms
+    DisplayLines total: 1ms
+FilterAndDisplayLines start: 0ms
+  FilterLines: 1ms
+  UpdateDisplay: 2ms
+  DisplayLines: 3ms
+FilterAndDisplayLines total: 7ms
+  LineCollection(lazy): FindLines=11ms Alloc=0ms LazyInit=12ms Finalize=2ms Total=25ms
+LoadLines fast breakdown: ReadBytes=18ms, LineCollection=28ms, Total=46ms
+LoadLines total (before LinesChanged): 49ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    EndUpdate+Redraw: 0ms
+    LineNumbersInCollection: 0ms
+    SelectLineNumber: 2ms
+    DisplayLines total: 2ms
+FilterAndDisplayLines start: 0ms
+  FilterLines: 0ms
+  UpdateDisplay: 0ms
+  DisplayLines: 11ms
+FilterAndDisplayLines total: 12ms
+  LineCollection(lazy): FindLines=29ms Alloc=0ms LazyInit=16ms Finalize=3ms Total=49ms
+LoadLines fast breakdown: ReadBytes=71ms, LineCollection=50ms, Total=121ms
+LoadLines total (before LinesChanged): 123ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    EndUpdate+Redraw: 0ms
+    LineNumbersInCollection: 0ms
+    SelectLineNumber: 5ms
+    DisplayLines total: 5ms
+FilterAndDisplayLines start: 0ms
+  FilterLines: 0ms
+  UpdateDisplay: 0ms
+  DisplayLines: 6ms
+FilterAndDisplayLines total: 6ms
+  LineCollection(lazy): FindLines=10ms Alloc=0ms LazyInit=5ms Finalize=1ms Total=17ms
+LoadLines fast breakdown: ReadBytes=22ms, LineCollection=18ms, Total=40ms
+LoadLines total (before LinesChanged): 42ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    EndUpdate+Redraw: 0ms
+    LineNumbersInCollection: 0ms
+    SelectLineNumber: 2ms
+    DisplayLines total: 2ms
+FilterAndDisplayLines start: 0ms
+  FilterLines: 0ms
+  UpdateDisplay: 0ms
+  DisplayLines: 2ms
+FilterAndDisplayLines total: 2ms
+  LineCollection(lazy): FindLines=62ms Alloc=0ms LazyInit=21ms Finalize=4ms Total=89ms
+LoadLines fast breakdown: ReadBytes=238ms, LineCollection=90ms, Total=328ms
+LoadLines total (before LinesChanged): 332ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 1ms
+    EndUpdate+Redraw: 2ms
+    LineNumbersInCollection: 0ms
+    SelectLineNumber: 4ms
+    DisplayLines total: 6ms
+FilterAndDisplayLines start: 0ms
+  FilterLines: 0ms
+  UpdateDisplay: 0ms
+  DisplayLines: 8ms
+FilterAndDisplayLines total: 8ms
+  LineCollection(lazy): FindLines=12ms Alloc=0ms LazyInit=8ms Finalize=1ms Total=22ms
+LoadLines fast breakdown: ReadBytes=58ms, LineCollection=23ms, Total=81ms
+LoadLines total (before LinesChanged): 86ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    EndUpdate+Redraw: 1ms
+    LineNumbersInCollection: 0ms
+    SelectLineNumber: 2ms
+    DisplayLines total: 3ms
+FilterAndDisplayLines start: 0ms
+  FilterLines: 0ms
+  UpdateDisplay: 0ms
+  DisplayLines: 4ms
+FilterAndDisplayLines total: 4ms
+  LineCollection(lazy): FindLines=31ms Alloc=18ms LazyInit=15ms Finalize=3ms Total=68ms
+LoadLines fast breakdown: ReadBytes=144ms, LineCollection=70ms, Total=214ms
+LoadLines total (before LinesChanged): 216ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    EndUpdate+Redraw: 1ms
+    LineNumbersInCollection: 0ms
+    SelectLineNumber: 5ms
+    DisplayLines total: 6ms
+FilterAndDisplayLines start: 0ms
+  FilterLines: 0ms
+  UpdateDisplay: 0ms
+  DisplayLines: 6ms
+FilterAndDisplayLines total: 6ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 1ms
+    EndUpdate+Redraw: 1ms
+    DisplayLines total: 1ms
+FilterAndDisplayLines start: 0ms
+  FilterLines: 1ms
+  UpdateDisplay: 2ms
+  DisplayLines: 3ms
+FilterAndDisplayLines total: 6ms
+  LineCollection(lazy): FindLines=36ms Alloc=0ms LazyInit=24ms Finalize=4ms Total=66ms
+LoadLines fast breakdown: ReadBytes=74ms, LineCollection=69ms, Total=143ms
+LoadLines total (before LinesChanged): 146ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    LineNumbersInCollection: 0ms
+    SelectLineNumber: 6ms
+    EndUpdate+Redraw: 6ms
+    DisplayLines total: 6ms
+FilterAndDisplayLines start: 0ms
+  FilterLines: 0ms
+  UpdateDisplay: 0ms
+  DisplayLines: 7ms
+FilterAndDisplayLines total: 7ms
+  LineCollection(lazy): FindLines=10ms Alloc=0ms LazyInit=6ms Finalize=1ms Total=18ms
+LoadLines fast breakdown: ReadBytes=60ms, LineCollection=19ms, Total=79ms
+LoadLines total (before LinesChanged): 81ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    LineNumbersInCollection: 0ms
+    SelectLineNumber: 2ms
+    EndUpdate+Redraw: 2ms
+    DisplayLines total: 2ms
+FilterAndDisplayLines start: 0ms
+  FilterLines: 0ms
+  UpdateDisplay: 0ms
+  DisplayLines: 3ms
+FilterAndDisplayLines total: 3ms
+  LineCollection(lazy): FindLines=33ms Alloc=0ms LazyInit=18ms Finalize=3ms Total=56ms
+LoadLines fast breakdown: ReadBytes=79ms, LineCollection=56ms, Total=135ms
+LoadLines total (before LinesChanged): 138ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    LineNumbersInCollection: 0ms
+    SelectLineNumber: 5ms
+    EndUpdate+Redraw: 5ms
+    DisplayLines total: 5ms
+FilterAndDisplayLines start: 0ms
+  FilterLines: 0ms
+  UpdateDisplay: 0ms
+  DisplayLines: 6ms
+FilterAndDisplayLines total: 6ms
+  LineCollection(lazy): FindLines=11ms Alloc=8ms LazyInit=5ms Finalize=0ms Total=26ms
+LoadLines fast breakdown: ReadBytes=63ms, LineCollection=27ms, Total=90ms
+LoadLines total (before LinesChanged): 92ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    LineNumbersInCollection: 0ms
+    SelectLineNumber: 2ms
+    EndUpdate+Redraw: 2ms
+    DisplayLines total: 2ms
+FilterAndDisplayLines start: 0ms
+  FilterLines: 0ms
+  UpdateDisplay: 0ms
+  DisplayLines: 2ms
+FilterAndDisplayLines total: 3ms
+  LineCollection(lazy): FindLines=21ms Alloc=7ms LazyInit=15ms Finalize=3ms Total=48ms
+LoadLines fast breakdown: ReadBytes=192ms, LineCollection=49ms, Total=241ms
+LoadLines total (before LinesChanged): 244ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    LineNumbersInCollection: 0ms
+    SelectLineNumber: 5ms
+    EndUpdate+Redraw: 6ms
+    DisplayLines total: 6ms
+FilterAndDisplayLines start: 0ms
+  FilterLines: 0ms
+  UpdateDisplay: 1ms
+  DisplayLines: 6ms
+FilterAndDisplayLines total: 7ms
+  LineCollection(lazy): FindLines=11ms Alloc=1ms LazyInit=4ms Finalize=0ms Total=18ms
+LoadLines fast breakdown: ReadBytes=38ms, LineCollection=19ms, Total=57ms
+LoadLines total (before LinesChanged): 59ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    LineNumbersInCollection: 0ms
+    SelectLineNumber: 2ms
+    EndUpdate+Redraw: 2ms
+    DisplayLines total: 2ms
+FilterAndDisplayLines start: 0ms
+  FilterLines: 0ms
+  UpdateDisplay: 0ms
+  DisplayLines: 2ms
+FilterAndDisplayLines total: 3ms
+  LineCollection(lazy): FindLines=37ms Alloc=3ms LazyInit=22ms Finalize=4ms Total=67ms
+LoadLines fast breakdown: ReadBytes=176ms, LineCollection=69ms, Total=245ms
+LoadLines total (before LinesChanged): 248ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 1ms
+    LineNumbersInCollection: 0ms
+    SelectLineNumber: 5ms
+    EndUpdate+Redraw: 7ms
+    DisplayLines total: 7ms
+FilterAndDisplayLines start: 0ms
+  FilterLines: 0ms
+  UpdateDisplay: 1ms
+  DisplayLines: 7ms
+FilterAndDisplayLines total: 9ms
+  LineCollection(lazy): FindLines=15ms Alloc=0ms LazyInit=9ms Finalize=1ms Total=26ms
+LoadLines fast breakdown: ReadBytes=61ms, LineCollection=28ms, Total=89ms
+LoadLines total (before LinesChanged): 93ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    LineNumbersInCollection: 0ms
+    SelectLineNumber: 2ms
+    EndUpdate+Redraw: 2ms
+    DisplayLines total: 2ms
+FilterAndDisplayLines start: 0ms
+  FilterLines: 0ms
+  UpdateDisplay: 0ms
+  DisplayLines: 3ms
+FilterAndDisplayLines total: 3ms
+  LineCollection(lazy): FindLines=115ms Alloc=44ms LazyInit=18ms Finalize=14ms Total=192ms
+LoadLines fast breakdown: ReadBytes=275ms, LineCollection=194ms, Total=470ms
+LoadLines total (before LinesChanged): 474ms
+    HorizontalExtent: 1ms
+    LB_SETCOUNT: 3ms
+    LineNumbersInCollection: 0ms
+    SelectLineNumber: 5ms
+    EndUpdate+Redraw: 8ms
+    DisplayLines total: 9ms
+FilterAndDisplayLines start: 0ms
+  FilterLines: 1ms
+  UpdateDisplay: 1ms
+  DisplayLines: 10ms
+FilterAndDisplayLines total: 13ms
+  LineCollection(lazy): FindLines=27ms Alloc=25ms LazyInit=4ms Finalize=1ms Total=58ms
+LoadLines fast breakdown: ReadBytes=72ms, LineCollection=59ms, Total=131ms
+LoadLines total (before LinesChanged): 135ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    LineNumbersInCollection: 0ms
+    SelectLineNumber: 2ms
+    EndUpdate+Redraw: 2ms
+    DisplayLines total: 2ms
+FilterAndDisplayLines start: 0ms
+  FilterLines: 0ms
+  UpdateDisplay: 0ms
+  DisplayLines: 2ms
+FilterAndDisplayLines total: 2ms
+  LineCollection(lazy): FindLines=33ms Alloc=0ms LazyInit=19ms Finalize=4ms Total=57ms
+LoadLines fast breakdown: ReadBytes=67ms, LineCollection=59ms, Total=126ms
+LoadLines total (before LinesChanged): 128ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    LineNumbersInCollection: 0ms
+    SelectLineNumber: 5ms
+    EndUpdate+Redraw: 6ms
+    DisplayLines total: 6ms
+FilterAndDisplayLines start: 0ms
+  FilterLines: 0ms
+  UpdateDisplay: 0ms
+  DisplayLines: 7ms
+FilterAndDisplayLines total: 7ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 2ms
+    EndUpdate+Redraw: 2ms
+    DisplayLines total: 2ms
+FilterAndDisplayLines start: 0ms
+  FilterLines: 6ms
+  UpdateDisplay: 8ms
+  DisplayLines: 4ms
+FilterAndDisplayLines total: 18ms
+  LineCollection(lazy): FindLines=40ms Alloc=0ms LazyInit=314ms Finalize=5ms Total=360ms
+LoadLines fast breakdown: ReadBytes=210ms, LineCollection=366ms, Total=576ms
+LoadLines total (before LinesChanged): 600ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    LineNumbersInCollection: 0ms
+    SelectLineNumber: 6ms
+    EndUpdate+Redraw: 6ms
+    DisplayLines total: 6ms
+FilterAndDisplayLines start: 0ms
+  FilterLines: 0ms
+  UpdateDisplay: 0ms
+  DisplayLines: 7ms
+FilterAndDisplayLines total: 7ms
+  LineCollection(lazy): FindLines=23ms Alloc=6ms LazyInit=43ms Finalize=1ms Total=74ms
+LoadLines fast breakdown: ReadBytes=56ms, LineCollection=75ms, Total=131ms
+LoadLines total (before LinesChanged): 135ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    LineNumbersInCollection: 0ms
+    SelectLineNumber: 2ms
+    EndUpdate+Redraw: 3ms
+    DisplayLines total: 3ms
+FilterAndDisplayLines start: 0ms
+  FilterLines: 0ms
+  UpdateDisplay: 0ms
+  DisplayLines: 3ms
+FilterAndDisplayLines total: 4ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 2ms
+    EndUpdate+Redraw: 2ms
+    DisplayLines total: 2ms
+FilterAndDisplayLines start: 0ms
+  FilterLines: 3ms
+  UpdateDisplay: 5ms
+  DisplayLines: 4ms
+FilterAndDisplayLines total: 12ms
+  LineCollection(lazy): FindLines=39ms Alloc=0ms LazyInit=120ms Finalize=4ms Total=165ms
+LoadLines fast breakdown: ReadBytes=253ms, LineCollection=171ms, Total=424ms
+LoadLines total (before LinesChanged): 439ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    LineNumbersInCollection: 1ms
+    SelectLineNumber: 6ms
+    EndUpdate+Redraw: 6ms
+    DisplayLines total: 6ms
+FilterAndDisplayLines start: 0ms
+  FilterLines: 0ms
+  UpdateDisplay: 1ms
+  DisplayLines: 7ms
+FilterAndDisplayLines total: 9ms
+  LineCollection(lazy): FindLines=9ms Alloc=5ms LazyInit=5ms Finalize=1ms Total=22ms
+LoadLines fast breakdown: ReadBytes=57ms, LineCollection=22ms, Total=80ms
+LoadLines total (before LinesChanged): 85ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    LineNumbersInCollection: 0ms
+    SelectLineNumber: 2ms
+    EndUpdate+Redraw: 2ms
+    DisplayLines total: 2ms
+FilterAndDisplayLines start: 0ms
+  FilterLines: 0ms
+  UpdateDisplay: 0ms
+  DisplayLines: 3ms
+FilterAndDisplayLines total: 3ms
+  LineCollection(lazy): FindLines=34ms Alloc=5ms LazyInit=17ms Finalize=4ms Total=62ms
+LoadLines fast breakdown: ReadBytes=217ms, LineCollection=63ms, Total=280ms
+LoadLines total (before LinesChanged): 285ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    LineNumbersInCollection: 0ms
+    SelectLineNumber: 5ms
+    EndUpdate+Redraw: 6ms
+    DisplayLines total: 6ms
+FilterAndDisplayLines start: 0ms
+  FilterLines: 0ms
+  UpdateDisplay: 1ms
+  DisplayLines: 6ms
+FilterAndDisplayLines total: 7ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 1ms
+    EndUpdate+Redraw: 1ms
+    DisplayLines total: 1ms
+FilterAndDisplayLines start: 0ms
+  FilterLines: 1ms
+  UpdateDisplay: 2ms
+  DisplayLines: 4ms
+FilterAndDisplayLines total: 7ms
+  LineCollection(lazy): FindLines=13ms Alloc=0ms LazyInit=17ms Finalize=3ms Total=34ms
+LoadLines fast breakdown: ReadBytes=18ms, LineCollection=37ms, Total=55ms
+LoadLines total (before LinesChanged): 85ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    LineNumbersInCollection: 1ms
+    SelectLineNumber: 3ms
+    EndUpdate+Redraw: 3ms
+    DisplayLines total: 3ms
+FilterAndDisplayLines start: 0ms
+  FilterLines: 0ms
+  UpdateDisplay: 11ms
+  DisplayLines: 4ms
+FilterAndDisplayLines total: 26ms
+  LineCollection(lazy): FindLines=29ms Alloc=0ms LazyInit=19ms Finalize=2ms Total=51ms
+LoadLines fast breakdown: ReadBytes=56ms, LineCollection=52ms, Total=108ms
+LoadLines total (before LinesChanged): 113ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    LineNumbersInCollection: 0ms
+    SelectLineNumber: 5ms
+    EndUpdate+Redraw: 6ms
+    DisplayLines total: 6ms
+FilterAndDisplayLines start: 0ms
+  FilterLines: 0ms
+  UpdateDisplay: 0ms
+  DisplayLines: 7ms
+FilterAndDisplayLines total: 7ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 1ms
+    EndUpdate+Redraw: 1ms
+    DisplayLines total: 1ms
+FilterAndDisplayLines start: 0ms
+  FilterLines: 1ms
+  UpdateDisplay: 2ms
+  DisplayLines: 3ms
+FilterAndDisplayLines total: 6ms
+  LineCollection(lazy): FindLines=55ms Alloc=0ms LazyInit=31ms Finalize=6ms Total=94ms
+LoadLines fast breakdown: ReadBytes=262ms, LineCollection=98ms, Total=360ms
+LoadLines total (before LinesChanged): 383ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 1ms
+    LineNumbersInCollection: 0ms
+    SelectLineNumber: 5ms
+    EndUpdate+Redraw: 6ms
+    DisplayLines total: 6ms
+FilterAndDisplayLines start: 0ms
+  FilterLines: 0ms
+  UpdateDisplay: 0ms
+  DisplayLines: 8ms
+FilterAndDisplayLines total: 8ms
+  LineCollection(lazy): FindLines=13ms Alloc=0ms LazyInit=6ms Finalize=1ms Total=22ms
+LoadLines fast breakdown: ReadBytes=73ms, LineCollection=23ms, Total=96ms
+LoadLines total (before LinesChanged): 105ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 1ms
+    LineNumbersInCollection: 0ms
+    SelectLineNumber: 2ms
+    EndUpdate+Redraw: 3ms
+    DisplayLines total: 3ms
+FilterAndDisplayLines start: 0ms
+  FilterLines: 0ms
+  UpdateDisplay: 0ms
+  DisplayLines: 4ms
+FilterAndDisplayLines total: 4ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 4ms
+    EndUpdate+Redraw: 4ms
+    DisplayLines total: 4ms
+FilterAndDisplayLines start: 0ms
+  FilterLines: 1ms
+  UpdateDisplay: 2ms
+  DisplayLines: 6ms
+FilterAndDisplayLines total: 9ms
+  LineCollection(lazy): FindLines=11ms Alloc=0ms LazyInit=12ms Finalize=2ms Total=26ms
+LoadLines fast breakdown: ReadBytes=60ms, LineCollection=28ms, Total=88ms
+LoadLines total (before LinesChanged): 91ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    LineNumbersInCollection: 0ms
+    SelectLineNumber: 2ms
+    EndUpdate+Redraw: 2ms
+    DisplayLines total: 2ms
+FilterAndDisplayLines start: 0ms
+  FilterLines: 0ms
+  UpdateDisplay: 0ms
+  DisplayLines: 3ms
+FilterAndDisplayLines total: 3ms
+  LineCollection(lazy): FindLines=30ms Alloc=0ms LazyInit=15ms Finalize=3ms Total=50ms
+LoadLines fast breakdown: ReadBytes=278ms, LineCollection=51ms, Total=329ms
+LoadLines total (before LinesChanged): 331ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    LineNumbersInCollection: 0ms
+    SelectLineNumber: 5ms
+    EndUpdate+Redraw: 5ms
+    DisplayLines total: 5ms
+FilterAndDisplayLines start: 0ms
+  FilterLines: 0ms
+  UpdateDisplay: 0ms
+  DisplayLines: 6ms
+FilterAndDisplayLines total: 6ms
+  LineCollection(lazy): FindLines=11ms Alloc=0ms LazyInit=8ms Finalize=2ms Total=22ms
+LoadLines fast breakdown: ReadBytes=69ms, LineCollection=23ms, Total=92ms
+LoadLines total (before LinesChanged): 98ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    LineNumbersInCollection: 0ms
+    SelectLineNumber: 2ms
+    EndUpdate+Redraw: 2ms
+    DisplayLines total: 2ms
+FilterAndDisplayLines start: 0ms
+  FilterLines: 0ms
+  UpdateDisplay: 0ms
+  DisplayLines: 3ms
+FilterAndDisplayLines total: 3ms
+  LineCollection(lazy): FindLines=47ms Alloc=0ms LazyInit=22ms Finalize=4ms Total=74ms
+LoadLines fast breakdown: ReadBytes=253ms, LineCollection=75ms, Total=328ms
+LoadLines total (before LinesChanged): 331ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    LineNumbersInCollection: 0ms
+    SelectLineNumber: 5ms
+    EndUpdate+Redraw: 6ms
+    DisplayLines total: 6ms
+FilterAndDisplayLines start: 0ms
+  FilterLines: 0ms
+  UpdateDisplay: 0ms
+  DisplayLines: 7ms
+FilterAndDisplayLines total: 7ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    EndUpdate+Redraw: 0ms
+    DisplayLines total: 0ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    LineNumbersInCollection: 4ms
+    SelectLineNumber: 10ms
+    EndUpdate+Redraw: 19ms
+    DisplayLines total: 19ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    LineNumbersInCollection: 2ms
+    SelectLineNumber: 4ms
+    EndUpdate+Redraw: 4ms
+    DisplayLines total: 4ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    LineNumbersInCollection: 4ms
+    SelectLineNumber: 9ms
+    EndUpdate+Redraw: 9ms
+    DisplayLines total: 9ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    LineNumbersInCollection: 2ms
+    SelectLineNumber: 4ms
+    EndUpdate+Redraw: 4ms
+    DisplayLines total: 4ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    LineNumbersInCollection: 3ms
+    SelectLineNumber: 9ms
+    EndUpdate+Redraw: 10ms
+    DisplayLines total: 10ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    LineNumbersInCollection: 3ms
+    SelectLineNumber: 7ms
+    EndUpdate+Redraw: 8ms
+    DisplayLines total: 8ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    LineNumbersInCollection: 2ms
+    SelectLineNumber: 7ms
+    EndUpdate+Redraw: 9ms
+    DisplayLines total: 9ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    EndUpdate+Redraw: 0ms
+    DisplayLines total: 0ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 1ms
+    LineNumbersInCollection: 5ms
+    SelectLineNumber: 11ms
+    EndUpdate+Redraw: 12ms
+    DisplayLines total: 12ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    LineNumbersInCollection: 2ms
+    SelectLineNumber: 4ms
+    EndUpdate+Redraw: 4ms
+    DisplayLines total: 4ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    LineNumbersInCollection: 1ms
+    SelectLineNumber: 3ms
+    EndUpdate+Redraw: 3ms
+    DisplayLines total: 3ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    LineNumbersInCollection: 3ms
+    SelectLineNumber: 8ms
+    EndUpdate+Redraw: 10ms
+    DisplayLines total: 10ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    LineNumbersInCollection: 2ms
+    SelectLineNumber: 4ms
+    EndUpdate+Redraw: 4ms
+    DisplayLines total: 4ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    EndUpdate+Redraw: 1ms
+    DisplayLines total: 1ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    LineNumbersInCollection: 1ms
+    SelectLineNumber: 4ms
+    EndUpdate+Redraw: 6ms
+    DisplayLines total: 6ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    LineNumbersInCollection: 4ms
+    SelectLineNumber: 9ms
+    EndUpdate+Redraw: 11ms
+    DisplayLines total: 11ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    LineNumbersInCollection: 1ms
+    SelectLineNumber: 3ms
+    EndUpdate+Redraw: 3ms
+    DisplayLines total: 3ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 1ms
+    LineNumbersInCollection: 2ms
+    SelectLineNumber: 7ms
+    EndUpdate+Redraw: 10ms
+    DisplayLines total: 10ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    LineNumbersInCollection: 2ms
+    SelectLineNumber: 4ms
+    EndUpdate+Redraw: 5ms
+    DisplayLines total: 5ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    LineNumbersInCollection: 1ms
+    SelectLineNumber: 6ms
+    EndUpdate+Redraw: 8ms
+    DisplayLines total: 8ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    LineNumbersInCollection: 2ms
+    SelectLineNumber: 3ms
+    EndUpdate+Redraw: 4ms
+    DisplayLines total: 4ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 1ms
+    LineNumbersInCollection: 2ms
+    SelectLineNumber: 10ms
+    EndUpdate+Redraw: 13ms
+    DisplayLines total: 13ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    LineNumbersInCollection: 5ms
+    SelectLineNumber: 7ms
+    EndUpdate+Redraw: 13ms
+    DisplayLines total: 14ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    LineNumbersInCollection: 4ms
+    SelectLineNumber: 9ms
+    EndUpdate+Redraw: 12ms
+    DisplayLines total: 12ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    EndUpdate+Redraw: 0ms
+    DisplayLines total: 0ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    LineNumbersInCollection: 5ms
+    SelectLineNumber: 11ms
+    EndUpdate+Redraw: 12ms
+    DisplayLines total: 12ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    LineNumbersInCollection: 2ms
+    SelectLineNumber: 4ms
+    EndUpdate+Redraw: 7ms
+    DisplayLines total: 7ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    EndUpdate+Redraw: 0ms
+    DisplayLines total: 0ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    LineNumbersInCollection: 3ms
+    SelectLineNumber: 5ms
+    EndUpdate+Redraw: 7ms
+    DisplayLines total: 7ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    LineNumbersInCollection: 4ms
+    SelectLineNumber: 10ms
+    EndUpdate+Redraw: 12ms
+    DisplayLines total: 12ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 1ms
+    LineNumbersInCollection: 2ms
+    SelectLineNumber: 5ms
+    EndUpdate+Redraw: 6ms
+    DisplayLines total: 6ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 1ms
+    LineNumbersInCollection: 5ms
+    SelectLineNumber: 11ms
+    EndUpdate+Redraw: 12ms
+    DisplayLines total: 12ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    EndUpdate+Redraw: 0ms
+    DisplayLines total: 0ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    LineNumbersInCollection: 5ms
+    SelectLineNumber: 10ms
+    EndUpdate+Redraw: 13ms
+    DisplayLines total: 13ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    EndUpdate+Redraw: 0ms
+    DisplayLines total: 0ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    EndUpdate+Redraw: 0ms
+    DisplayLines total: 0ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    EndUpdate+Redraw: 0ms
+    DisplayLines total: 0ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    EndUpdate+Redraw: 0ms
+    DisplayLines total: 0ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    EndUpdate+Redraw: 0ms
+    DisplayLines total: 0ms
+  LineCollection(lazy): FindLines=14ms Alloc=0ms LazyInit=12ms Finalize=3ms Total=31ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    LineNumbersInCollection: 3ms
+    SelectLineNumber: 4ms
+    EndUpdate+Redraw: 7ms
+    DisplayLines total: 7ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    EndUpdate+Redraw: 0ms
+    DisplayLines total: 0ms
+  LineCollection(lazy): FindLines=14ms Alloc=0ms LazyInit=13ms Finalize=2ms Total=31ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    LineNumbersInCollection: 0ms
+    SelectLineNumber: 3ms
+    EndUpdate+Redraw: 6ms
+    DisplayLines total: 6ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    LineNumbersInCollection: 0ms
+    SelectLineNumber: 4ms
+    EndUpdate+Redraw: 4ms
+    DisplayLines total: 4ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    EndUpdate+Redraw: 0ms
+    DisplayLines total: 0ms
+  LineCollection(lazy): FindLines=13ms Alloc=0ms LazyInit=18ms Finalize=2ms Total=34ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    LineNumbersInCollection: 0ms
+    SelectLineNumber: 2ms
+    EndUpdate+Redraw: 4ms
+    DisplayLines total: 4ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    LineNumbersInCollection: 0ms
+    SelectLineNumber: 4ms
+    EndUpdate+Redraw: 4ms
+    DisplayLines total: 4ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    EndUpdate+Redraw: 0ms
+    DisplayLines total: 0ms
+  LineCollection(lazy): FindLines=14ms Alloc=0ms LazyInit=13ms Finalize=2ms Total=31ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    LineNumbersInCollection: 0ms
+    SelectLineNumber: 2ms
+    EndUpdate+Redraw: 4ms
+    DisplayLines total: 4ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    LineNumbersInCollection: 0ms
+    SelectLineNumber: 4ms
+    EndUpdate+Redraw: 4ms
+    DisplayLines total: 4ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    LineNumbersInCollection: 0ms
+    SelectLineNumber: 4ms
+    EndUpdate+Redraw: 5ms
+    DisplayLines total: 5ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    EndUpdate+Redraw: 0ms
+    DisplayLines total: 0ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    EndUpdate+Redraw: 0ms
+    DisplayLines total: 0ms
+  LineCollection(lazy): FindLines=13ms Alloc=0ms LazyInit=16ms Finalize=3ms Total=32ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    LineNumbersInCollection: 0ms
+    SelectLineNumber: 3ms
+    EndUpdate+Redraw: 5ms
+    DisplayLines total: 5ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    LineNumbersInCollection: 0ms
+    SelectLineNumber: 4ms
+    EndUpdate+Redraw: 4ms
+    DisplayLines total: 4ms
+    HorizontalExtent: 4ms
+    LB_SETCOUNT: 0ms
+    LineNumbersInCollection: 0ms
+    SelectLineNumber: 6ms
+    EndUpdate+Redraw: 7ms
+    DisplayLines total: 12ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    EndUpdate+Redraw: 0ms
+    DisplayLines total: 0ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    EndUpdate+Redraw: 0ms
+    DisplayLines total: 0ms
+  LineCollection(lazy): FindLines=14ms Alloc=0ms LazyInit=25ms Finalize=3ms Total=42ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    LineNumbersInCollection: 0ms
+    SelectLineNumber: 2ms
+    EndUpdate+Redraw: 3ms
+    DisplayLines total: 3ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    EndUpdate+Redraw: 0ms
+    DisplayLines total: 0ms
+  LineCollection(lazy): FindLines=14ms Alloc=0ms LazyInit=13ms Finalize=2ms Total=30ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    LineNumbersInCollection: 0ms
+    SelectLineNumber: 3ms
+    EndUpdate+Redraw: 5ms
+    DisplayLines total: 5ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    EndUpdate+Redraw: 0ms
+    DisplayLines total: 0ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    EndUpdate+Redraw: 0ms
+    DisplayLines total: 0ms
+  LineCollection(lazy): FindLines=13ms Alloc=0ms LazyInit=13ms Finalize=2ms Total=28ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    LineNumbersInCollection: 0ms
+    SelectLineNumber: 2ms
+    EndUpdate+Redraw: 4ms
+    DisplayLines total: 4ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    EndUpdate+Redraw: 0ms
+    DisplayLines total: 0ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    EndUpdate+Redraw: 0ms
+    DisplayLines total: 0ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    EndUpdate+Redraw: 0ms
+    DisplayLines total: 0ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    EndUpdate+Redraw: 0ms
+    DisplayLines total: 0ms
+    HorizontalExtent: 0ms
+    LB_SETCOUNT: 0ms
+    EndUpdate+Redraw: 0ms
+    DisplayLines total: 0ms

@@ -1,0 +1,2 @@
+E:\迅雷下载\TextAnalysisTool.NET\TextAnalysisTool\obj\Release\net8.0\TextAnalysisTool.NET.Properties.Resources.resources
+E:\迅雷下载\TextAnalysisTool.NET\TextAnalysisTool\obj\Release\net8.0\Benchmark.csproj.GenerateResource.cache
