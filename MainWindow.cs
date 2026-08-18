@@ -41,7 +41,7 @@ namespace TextAnalysisTool.NET
 		private int m_lockWindowUpdateCount = 0;
 		private CTextAnalysisTool m_textAnalysisTool;
 
-		private readonly TabControl m_tabControl;
+		private readonly Panel m_mainPanel;
 
 		private readonly List<TabInfo> m_tabs = new List<TabInfo>();
 
@@ -51,7 +51,7 @@ namespace TextAnalysisTool.NET
 		{
 			public CTextAnalysisTool Tool;
 
-			public TabPage Page;
+			public Panel Page;
 
 			public LineCollectionDisplay LineDisplay;
 
@@ -416,11 +416,8 @@ namespace TextAnalysisTool.NET
 				fullyEnabledMenuItem9
 			});
 			menuStrip.Items.AddRange(new ToolStripItem[5] { m_menuFile, m_menuEdit, m_menuView, m_menuFilter, fullyEnabledMenuItem10 });
-			m_tabControl = new TabControl();
-			m_tabControl.Dock = DockStyle.Fill;
-			m_tabControl.SelectedIndexChanged += TabControl_SelectedIndexChanged;
-			m_tabControl.Selecting += TabControl_Selecting;
-			m_tabControl.ControlRemoved += TabControl_ControlRemoved;
+			m_mainPanel = new Panel();
+			m_mainPanel.Dock = DockStyle.Fill;
 			m_lineCollectionDisplay = lineCollectionDisplay;
 			m_lineCollectionDisplay.TabIndex = 0;
 			m_lineCollectionDisplay.ListBox.ZoomLevelChanged += m_lineCollectionDisplay_ZoomLevelChanged;
@@ -491,7 +488,7 @@ namespace TextAnalysisTool.NET
 			m_statusMemory.ToolTipText = "Memory Cleaner";
 			m_statusMemory.Text = " Mem: -- ";
 			m_statusStrip.Items.Add(m_statusMemory);
-			base.Controls.AddRange(new Control[2] { m_tabControl, m_statusStrip });
+			base.Controls.AddRange(new Control[2] { m_mainPanel, m_statusStrip });
 			base.Controls.Add(menuStrip);
 			base.MainMenuStrip = menuStrip;
 			SetFilterListLocation(Settings.FilterListLocation);
@@ -1403,34 +1400,31 @@ namespace TextAnalysisTool.NET
 
 		private void CreateFirstTab(LineCollectionDisplay lineDisplay, Splitter splitter, FilterCollectionDisplay filterDisplay, LogFilesAndFiltersPane filterPane)
 		{
-			TabPage tabPage = new TabPage("[No file]");
-			tabPage.Tag = 0;
 			Panel panel = new Panel();
+			panel.Tag = 0;
 			panel.Dock = DockStyle.Fill;
 			panel.Controls.Add(filterPane);
 			panel.Controls.Add(splitter);
 			panel.Controls.Add(lineDisplay);
-			tabPage.Controls.Add(panel);
 			TabInfo tabInfo = new TabInfo
 			{
 				Tool = m_textAnalysisTool,
-				Page = tabPage,
+				Page = panel,
 				LineDisplay = lineDisplay,
 				FilterDisplay = filterDisplay,
 				FilterPane = filterPane,
 				Splitter = splitter
 			};
 			m_tabs.Add(tabInfo);
-			m_tabControl.TabPages.Add(tabPage);
-			m_tabControl.TabPages.Add(CreateAddTabPage());
-			m_activeTabIndex = 0;
+			m_mainPanel.Controls.Add(panel);
+			SwitchToTab(0);
 		}
 
-		private TabPage CreateAddTabPage()
+		private Panel CreateAddTabPage()
 		{
-			TabPage addTab = new TabPage("  +  ");
-			addTab.Tag = -1;
-			return addTab;
+			Panel addPanel = new Panel();
+			addPanel.Tag = -1;
+			return addPanel;
 		}
 
 		public void AddNewTab()
@@ -1447,27 +1441,27 @@ namespace TextAnalysisTool.NET
 			newLineDisplay.ListBox.DoubleClick += m_lineCollectionDisplay_DoubleClick;
 			newFilterDisplay.TabIndex = 1;
 			LogFilesAndFiltersPane newFilterPane = new LogFilesAndFiltersPane(newTool, newFilterDisplay, AddFilterFileFromTree);
-			TabPage tabPage = new TabPage("[No file]");
-			tabPage.Tag = m_tabs.Count;
 			Panel panel = new Panel();
+			panel.Tag = m_tabs.Count;
 			panel.Dock = DockStyle.Fill;
 			panel.Controls.Add(newFilterPane);
 			panel.Controls.Add(newSplitter);
 			panel.Controls.Add(newLineDisplay);
-			tabPage.Controls.Add(panel);
 			TabInfo tabInfo = new TabInfo
 			{
 				Tool = newTool,
-				Page = tabPage,
+				Page = panel,
 				LineDisplay = newLineDisplay,
 				FilterDisplay = newFilterDisplay,
 				FilterPane = newFilterPane,
 				Splitter = newSplitter
 			};
 			m_tabs.Add(tabInfo);
-			int addTabIndex = m_tabControl.TabPages.Count - 1;
-			m_tabControl.TabPages.Insert(addTabIndex, tabPage);
-			m_tabControl.SelectedIndex = addTabIndex;
+			int addTabIndex = m_tabs.Count - 1;
+			// hide newly added panel initially until switched
+			panel.Visible = false;
+			m_mainPanel.Controls.Add(panel);
+			SwitchToTab(addTabIndex);
 		}
 
 		public void CloseTab(int index)
@@ -1481,7 +1475,11 @@ namespace TextAnalysisTool.NET
 				return;
 			}
 			TabInfo tab = m_tabs[index];
-			m_tabControl.TabPages.Remove(tab.Page);
+			// remove panel from main panel
+			if (tab.Page != null && m_mainPanel.Controls.Contains(tab.Page))
+			{
+				m_mainPanel.Controls.Remove(tab.Page);
+			}
 			m_tabs.RemoveAt(index);
 			tab.Dispose();
 			for (int i = 0; i < m_tabs.Count; i++)
@@ -1498,7 +1496,6 @@ namespace TextAnalysisTool.NET
 			}
 			if (m_activeTabIndex >= 0 && m_activeTabIndex < m_tabs.Count)
 			{
-				m_tabControl.SelectedIndex = m_activeTabIndex;
 				SwitchToTab(m_activeTabIndex);
 			}
 		}
@@ -1511,6 +1508,18 @@ namespace TextAnalysisTool.NET
 			}
 			m_activeTabIndex = index;
 			TabInfo tab = m_tabs[index];
+
+			// hide all panels, then show the selected one
+			for (int i = 0; i < m_tabs.Count; i++)
+			{
+				var p = m_tabs[i].Page;
+				if (p != null)
+				{
+					p.Visible = (i == index);
+					if (i == index)
+						p.BringToFront();
+				}
+			}
 			m_textAnalysisTool = tab.Tool;
 			m_lineCollectionDisplay = tab.LineDisplay;
 			m_filterCollectionDisplay = tab.FilterDisplay;
@@ -1556,30 +1565,17 @@ namespace TextAnalysisTool.NET
 
 		private void TabControl_SelectedIndexChanged(object sender, EventArgs e)
 		{
-			if (m_tabControl.SelectedIndex >= 0 && m_tabControl.SelectedIndex < m_tabs.Count)
-			{
-				if (m_tabControl.SelectedIndex != m_activeTabIndex)
-				{
-					SwitchToTab(m_tabControl.SelectedIndex);
-				}
-			}
+			// TabControl removed - no-op
 		}
 
 		private void TabControl_Selecting(object sender, TabControlCancelEventArgs e)
 		{
-			if (e.TabPage != null && e.TabPage.Tag is int tag && tag == -1)
-			{
-				e.Cancel = true;
-				AddNewTab();
-			}
+			// TabControl removed - no-op
 		}
 
 		private void TabControl_ControlRemoved(object sender, ControlEventArgs e)
 		{
-			if (m_tabControl.TabPages.Count == 0)
-			{
-				AddNewTab();
-			}
+			// TabControl removed - no-op
 		}
 
 		private void ViewCleanMemory_Click(object sender, EventArgs e)
